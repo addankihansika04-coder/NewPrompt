@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS – Discover Your Direction",
+  "description": "AI-powered career discovery, personalized learning roadmaps, weekly action planning, and 24/7 mentorship for Class 10 students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+{
+  "users": {
+    "ace0bb38-0344-40ac-a784-3d5ac2c3b69e": {
+      "id": "ace0bb38-0344-40ac-a784-3d5ac2c3b69e",
+      "name": "Student",
+      "email": "",
+      "board": "CBSE",
+      "city": "India",
+      "class10Status": "Completed Class 10",
+      "createdAt": "2026-12-02T16:17:59.178Z",
+      "onboardingAnswers": null,
+      "recommendations": [],
+      "selectedCareerId": null,
+      "roadmaps": {},
+      "weeklyPlan": null,
+      "chatHistory": [],
+      "parentReport": null,
+      "passwordHash": "",
+      "passwordSalt": ""
+    }
+  },
+  "emailToId": {}
+}
